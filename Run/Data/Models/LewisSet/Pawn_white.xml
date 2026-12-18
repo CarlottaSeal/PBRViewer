@@ -1,0 +1,9 @@
+<StaticModelInfo
+    objFile="Data/Models/LewisSet/Pawn_white.glb"
+    pbr="true"
+    flipUV="true"
+    unitsPerMeter="0.064"
+    x="left"
+    y="up"
+    z="forward"
+/>

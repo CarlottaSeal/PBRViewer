@@ -1,0 +1,11 @@
+Temporary/
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+Run/*.exe
+Run/*.pdb
+Run/*.ilk
+Run/imgui.ini

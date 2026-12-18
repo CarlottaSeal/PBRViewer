@@ -1,0 +1,9 @@
+<StaticModelInfo
+    objFile="Data/Models/DamagedHelmetSplit/DamagedHelmet.gltf"
+    pbr="true"
+    flipUV="true"
+    unitsPerMeter="2"
+    x="left"
+    y="up"
+    z="forward"
+/>
